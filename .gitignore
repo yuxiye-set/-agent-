@@ -1,0 +1,24 @@
+# Frontend dependencies and generated output
+/node_modules/
+/dist/
+/.pnpm-store/
+*.tsbuildinfo
+
+# Windows build and isolated WebView2 test profiles
+/.sdk/
+/webview.zip
+/studio.ico
+/bin/
+/obj/
+
+# Local test captures (bundled portraits are under src/)
+/*.png
+
+# Local configuration and logs
+/.vs/
+/.vscode/
+.env
+.env.*
+!.env.example
+*.log
+*.user

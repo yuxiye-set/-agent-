@@ -1,0 +1,43 @@
+/* Desktop project controls */
+:root { --muted:#66768d; --blue:#275fdf; }
+h1 small { font-size:11px; color:#305fc2; background:#e7efff; padding:3px 6px; border-radius:6px; vertical-align:middle; }
+time,.who small,.member small,h4,.conv p,.day {color:#6c7a91}
+.who small {font-size:11px}
+.avatar.custom img {width:100%;height:100%;border-radius:inherit;object-fit:cover;filter:none}
+.profile img,.profile canvas {margin:4px auto 18px;width:134px;height:134px;object-fit:cover;border-radius:30%;box-shadow:0 0 0 1px #dce4f0;}
+.profile label {display:flex;gap:12px;align-items:center;margin:10px 0;}
+.profile input[type=range]{padding:0;width:auto;flex:1;accent-color:var(--blue)}
+.profile .actions {justify-content:center}
+.profile p {font-size:13px;text-align:center}
+.actions,.drill,.projectbar,.projectbar button,.actions button,.decision h3 {display:flex;align-items:center;gap:8px}
+.actions {flex-wrap:wrap}
+.actions button,.drill {border-radius:9px;padding:9px 12px;font-size:13px;color:var(--blue);background:#edf3ff;white-space:normal;overflow-wrap:anywhere;max-width:100%}
+.actions button:hover,.drill:hover{background:#dce8ff}
+.actions svg,.projectbar svg,.drill svg {width:16px;height:16px}
+.drill {width:100%;margin:7px 0 12px}
+.projectbar{padding:10px 4%;background:#f7f9fe;color:#546a91;border-bottom:1px solid #eef1f8; font-size:13px}
+.projectbar button:first-child{justify-content:flex-start;flex-shrink:1}
+.projectbar button:last-child{gap:3px;color:var(--blue)}
+.projectbar.held,.warning {background:#fff6e9;color:#994514}
+.warning{padding:10px 4%}
+.conv .urgent{color:#ad4b10}
+.discussion .channel{border:0;background:#f2f6ff;color:#3f61a1}
+.discussion .channel svg {fill:none;width:15px;height:15px}
+.decision {max-height:48vh;overflow:auto;padding:18px 20px;border-radius:15px;background:#fffaf1;border:1px solid #f3d7a7;margin-top:12px}
+.decision h3 {color:#93440e;margin-bottom:6px}
+.decision small {color:#81674d}
+.decision p {margin:12px 0 17px;white-space:pre-wrap;overflow-wrap:anywhere}
+.decision button {background:white;border:1px solid #efd4aa;color:#8a420a}
+.decision button:last-child {background:var(--blue);border-color:transparent;color:white}
+.job{display:block;min-width:0;flex-shrink:1;text-align:left;overflow-wrap:anywhere}
+.review{resize:vertical;min-height:145px;width:100%;margin:14px 0;padding:11px;border:1px solid #d8e1f0;border-radius:10px}
+.review:focus{border-color:var(--blue)}
+.member b,.who b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sideBody {padding-top:20px}
+.sideBody h3 {margin-bottom:10px}
+.divider {margin:15px 0 20px}
+button:focus-visible{outline:2px solid #3571ef;outline-offset:2px}
+nav{overflow:auto}
+@media(max-width:1120px){.tools{gap:12px}.discussion{gap:5px}.discussion button{margin-left:0}}
+@media(max-width:480px){.discussion .channel svg,.discussion>svg{display:none}.discussion button{padding:4px 6px}.discussion{font-size:12px}.discussion .channel{font-size:11px}.decision{padding:12px}.tools{gap:9px}}
+
